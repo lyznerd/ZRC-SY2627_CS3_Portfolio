@@ -31,7 +31,8 @@ def start_trip(vehicle):
     vehicle.move()
 
 
-car = Car()oat = Boat()
+car = Car()
+boat = Boat()
 drone = Drone()
 
 start_trip(car)
